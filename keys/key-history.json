@@ -6,7 +6,7 @@
    "fingerprintSha256": "e069634faea0967cf3ec8395ac8c06863296ed2ed2d316c52d802bb861b95ca3",
    "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA6nsWx3sUdhtLCSWa+DctuxonCqzkX1DFBRQEiulPIAk=\n-----END PUBLIC KEY-----\n",
    "firstSeen": "2026-11-22T06:57:20.750Z",
-   "lastSeen": "2026-12-03T14:28:33.420Z",
+   "lastSeen": "2026-12-03T14:37:25.447Z",
    "statuses": [
     {
      "seen": "2026-11-22T06:57:20.750Z",
@@ -269,7 +269,7 @@
      "trustBundle": "41145a98b059780e616abd2dd30befd6beb2761c604afe3b391d61836456b59f"
     },
     {
-     "seen": "2026-12-03T14:28:33.420Z",
+     "seen": "2026-12-03T14:37:25.447Z",
      "status": "ACTIVE",
      "trustBundle": "413b5351fd74c970263d5b7b22ccb217b1d0ed2b6c88cb7956362be7a0f74e60"
     }
@@ -330,7 +330,7 @@
     "history/trust-bundles/413b5351fd74c970263d5b7b22ccb217b1d0ed2b6c88cb7956362be7a0f74e60.json"
    ],
    "current": {
-    "seen": "2026-12-03T14:28:33.420Z",
+    "seen": "2026-12-03T14:37:25.447Z",
     "status": "ACTIVE",
     "trustBundle": "413b5351fd74c970263d5b7b22ccb217b1d0ed2b6c88cb7956362be7a0f74e60"
    }
