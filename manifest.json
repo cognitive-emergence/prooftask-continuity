@@ -1,10 +1,10 @@
 {
  "schema": "prooftask.continuity-mirror/v1",
- "builtAt": "2026-12-05T05:29:32.222Z",
+ "builtAt": "2026-12-05T07:33:04.312Z",
  "origin": "https://prooftask.com",
  "release": {
-  "commitSha": "31118622e249efb3f0a75b22003cbfd4d8b98f6a",
-  "deploymentId": "54e9d511-cf07-4ffd-9d6a-978ae6bac68a",
+  "commitSha": "1e37127308100aacb6e16c17f863ad985deda540",
+  "deploymentId": "e57f2b44-7cce-4756-a93e-92444fbfe2f4",
   "environment": "production"
  },
  "verifier": {
@@ -14,7 +14,7 @@
  },
  "trustBundle": {
   "path": "keys/prooftask-trust-bundle.json",
-  "sha256": "65b9f4a3a90c818126953007122161cc2b551aa2a2264be5761261e3c203e07e"
+  "sha256": "82fb7bca7d30e5afa98ceb06c7bee9e70b78fa6859bcabbbb4180216df0cff0a"
  },
  "transparencyLog": {
   "status": "NOT_AVAILABLE"
@@ -22,8 +22,8 @@
  "files": [
   {
    "path": "history/index.json",
-   "bytes": 20425,
-   "sha256": "4f9defa2359b2fcafd1c927ef4375cf7d83589afad548c361fc074971aeb568f"
+   "bytes": 20765,
+   "sha256": "f130de2272852287ce5889a0e7e60264830d0f0cb42e7b7f6fdbeb8e5ea76750"
   },
   {
    "path": "history/trust-bundles/0126af5850c9476632087844beb1628d18e9d50bff1dda0c3930e1ec780e10db.json",
@@ -196,6 +196,11 @@
    "sha256": "8203741380bfc15fd635befa6cd82f10f36ad6df61b0bfc2012c244c3b8a10aa"
   },
   {
+   "path": "history/trust-bundles/82fb7bca7d30e5afa98ceb06c7bee9e70b78fa6859bcabbbb4180216df0cff0a.json",
+   "bytes": 70885,
+   "sha256": "82fb7bca7d30e5afa98ceb06c7bee9e70b78fa6859bcabbbb4180216df0cff0a"
+  },
+  {
    "path": "history/trust-bundles/8306d622d727a44402911d050e11f75bdbffa106564bd99379d6d98e29a5afc9.json",
    "bytes": 60173,
    "sha256": "8306d622d727a44402911d050e11f75bdbffa106564bd99379d6d98e29a5afc9"
@@ -327,38 +332,38 @@
   },
   {
    "path": "index.ar.html",
-   "bytes": 27775,
-   "sha256": "315dc16280344c7182e17485e35d9d342c79c1f4bd93293e745605f3fbc219ba"
+   "bytes": 28090,
+   "sha256": "e46743eebe02008c1acf9ebb9a5276de924c66a0e857100b46b2dcd691564288"
   },
   {
    "path": "index.es.html",
-   "bytes": 27074,
-   "sha256": "c2fe310f1b8e51be0ce8647a62514f69b1d568fd5cbd1df3ca2d18ec4079d7a8"
+   "bytes": 27389,
+   "sha256": "963e3826a1846daa4f27575eb2e5c36dba797bb95498bb298c8cbc015acad905"
   },
   {
    "path": "index.html",
-   "bytes": 26633,
-   "sha256": "2aa6843a71316117897cdc468eeae30c8273e9e20089805a131bf9b673bd8dee"
+   "bytes": 26948,
+   "sha256": "ab37c218e146025cfc79f154bae277a05f3133659732054ba8cb0d7878043931"
   },
   {
    "path": "index.ja.html",
-   "bytes": 27447,
-   "sha256": "23235b0de6ba94cabb071b6f1dc1aacef338ea60c2fff7fda439e095ba4bb39f"
+   "bytes": 27762,
+   "sha256": "45c4a1c690357a3fe65f533187ab1fb26693e5d274a6fb49f14a475ec730429d"
   },
   {
    "path": "index.ko.html",
-   "bytes": 27053,
-   "sha256": "a62f1692b0c1dc4e321f0de63708283a6a6e90c53325e14763536a001aa2d477"
+   "bytes": 27368,
+   "sha256": "d2bdc38946a5b0a4f23518fd3c1826b9d1925293d12e7ca11ebfdc80adeb2e4e"
   },
   {
    "path": "index.pt-BR.html",
-   "bytes": 27055,
-   "sha256": "56b7d65165a80bdc9c6b8250d3bb965b28745c2de94e30cb20aae53b5ffd1106"
+   "bytes": 27370,
+   "sha256": "fb70af1c80498b3104da1ef00c394e072479bc8091f5ee80169ac18860111752"
   },
   {
    "path": "index.zh-CN.html",
-   "bytes": 26604,
-   "sha256": "24635016deebf23ca91e41b4f269b010fcbfa9253e9a7441ad9a4fb3d8da2f0f"
+   "bytes": 26919,
+   "sha256": "ccd5b4f4dc07cddd86caa77176d8358b2e54bbaf39b238ed11f5226d537512a7"
   },
   {
    "path": "keys/conformity-issuer.json",
@@ -372,8 +377,8 @@
   },
   {
    "path": "keys/key-history.json",
-   "bytes": 16540,
-   "sha256": "ce17473aa6452729f0f2898f8a4785a1d98816f34a40be407d8a4013940ecb03"
+   "bytes": 16805,
+   "sha256": "28d97d3691e1826a08be2020733c467c81d1a82d893dd85a18502e887b93dfb0"
   },
   {
    "path": "keys/operator-issuers.json",
@@ -387,8 +392,8 @@
   },
   {
    "path": "keys/prooftask-trust-bundle.json",
-   "bytes": 70473,
-   "sha256": "65b9f4a3a90c818126953007122161cc2b551aa2a2264be5761261e3c203e07e"
+   "bytes": 70885,
+   "sha256": "82fb7bca7d30e5afa98ceb06c7bee9e70b78fa6859bcabbbb4180216df0cff0a"
   },
   {
    "path": "LICENSE",
@@ -397,13 +402,13 @@
   },
   {
    "path": "SHA256SUMS",
-   "bytes": 10957,
-   "sha256": "e8d73732be2e8d978aeb7e3a1235e51eb0e6a87bbf25b33ff67404d61d57c592"
+   "bytes": 11115,
+   "sha256": "4b1f099c89cf85470c44c4bce7178d4dbd9e6b11849ca48093c7d519037ca41d"
   },
   {
    "path": "verifier/prooftask-buyer-record-checker.html",
-   "bytes": 4150356,
-   "sha256": "9cd61c38aad02a5b571ccf7f3b0c3e13e8c148c825e870fc733a84cdc99a8553"
+   "bytes": 4150922,
+   "sha256": "1f7dfc76740a0969813d4892e8d6eae39cae10a48d2f44ff1f7f10f48383e5bb"
   },
   {
    "path": "verifier/verify-conformity.mjs",
