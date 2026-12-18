@@ -6,7 +6,7 @@
    "fingerprintSha256": "e069634faea0967cf3ec8395ac8c06863296ed2ed2d316c52d802bb861b95ca3",
    "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA6nsWx3sUdhtLCSWa+DctuxonCqzkX1DFBRQEiulPIAk=\n-----END PUBLIC KEY-----\n",
    "firstSeen": "2026-11-22T06:57:20.750Z",
-   "lastSeen": "2026-12-18T11:46:03.314Z",
+   "lastSeen": "2026-12-18T17:49:31.468Z",
    "statuses": [
     {
      "seen": "2026-11-22T06:57:20.750Z",
@@ -552,6 +552,11 @@
      "seen": "2026-12-18T11:46:03.314Z",
      "status": "ACTIVE",
      "trustBundle": "75d44d30abd3676f356a0437a5e36f353c360ba4d1a637363e1986d62e38da00"
+    },
+    {
+     "seen": "2026-12-18T17:49:31.468Z",
+     "status": "ACTIVE",
+     "trustBundle": "bf0870afa2d6ffa287a9d506c36cb8d293cdd4491a043f7dcc90ed135230ea41"
     }
    ],
    "trustBundles": [
@@ -663,12 +668,13 @@
     "history/trust-bundles/363d07c512c97593f348b1d35e7a306819ddfb15d84d87752b0e069c839f6d64.json",
     "history/trust-bundles/b758413042ef779e4ab1370955f89a2cf8311deffc44d90fa95956585944853a.json",
     "history/trust-bundles/636b6f696438695fff03d860acd3e33a954a4581491a4ecae85cc53bb54bebb1.json",
-    "history/trust-bundles/75d44d30abd3676f356a0437a5e36f353c360ba4d1a637363e1986d62e38da00.json"
+    "history/trust-bundles/75d44d30abd3676f356a0437a5e36f353c360ba4d1a637363e1986d62e38da00.json",
+    "history/trust-bundles/bf0870afa2d6ffa287a9d506c36cb8d293cdd4491a043f7dcc90ed135230ea41.json"
    ],
    "current": {
-    "seen": "2026-12-18T11:46:03.314Z",
+    "seen": "2026-12-18T17:49:31.468Z",
     "status": "ACTIVE",
-    "trustBundle": "75d44d30abd3676f356a0437a5e36f353c360ba4d1a637363e1986d62e38da00"
+    "trustBundle": "bf0870afa2d6ffa287a9d506c36cb8d293cdd4491a043f7dcc90ed135230ea41"
    }
   }
  ]
