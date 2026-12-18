@@ -741,6 +741,13 @@
    "firstSeen": "2026-12-18T04:07:00.652Z",
    "lastSeen": "2026-12-18T04:25:47.587Z",
    "release": "c1d2b08909afb52e264bc87714ad963d4ec999a4"
+  },
+  {
+   "sha256": "b758413042ef779e4ab1370955f89a2cf8311deffc44d90fa95956585944853a",
+   "path": "history/trust-bundles/b758413042ef779e4ab1370955f89a2cf8311deffc44d90fa95956585944853a.json",
+   "firstSeen": "2026-12-18T05:57:24.520Z",
+   "lastSeen": "2026-12-18T05:57:24.520Z",
+   "release": "c0892a5f9a20fa8862adbd7263bef28bc71eb8e3"
   }
  ]
 }
