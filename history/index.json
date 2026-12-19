@@ -804,6 +804,13 @@
    "firstSeen": "2026-12-19T06:28:38.076Z",
    "lastSeen": "2026-12-19T06:44:05.310Z",
    "release": "e60dc8de95202839f6b296a06ef77e6d7fd06813"
+  },
+  {
+   "sha256": "cb02404e42a3b159834b241fe5e594804d7cda4d86924d54ee8b84f1485753ad",
+   "path": "history/trust-bundles/cb02404e42a3b159834b241fe5e594804d7cda4d86924d54ee8b84f1485753ad.json",
+   "firstSeen": "2026-12-19T08:18:27.277Z",
+   "lastSeen": "2026-12-19T08:18:27.277Z",
+   "release": "898187f39be42827106fb234e7ba8de4acf55bc0"
   }
  ]
 }
