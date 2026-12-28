@@ -1238,6 +1238,13 @@
    "firstSeen": "2026-12-28T05:59:24.070Z",
    "lastSeen": "2026-12-28T06:18:35.226Z",
    "release": "9145b326d7f2499ba631b2f9e51ffdddae596d15"
+  },
+  {
+   "sha256": "df4a1241c151a41ac818a68191d1fb31a1dd4c2724b4a63231ce2543244b4fda",
+   "path": "history/trust-bundles/df4a1241c151a41ac818a68191d1fb31a1dd4c2724b4a63231ce2543244b4fda.json",
+   "firstSeen": "2026-12-28T10:24:27.886Z",
+   "lastSeen": "2026-12-28T10:24:27.886Z",
+   "release": "141d92dc3a9e15ae3539ee747368ed6721750d3e"
   }
  ]
 }
