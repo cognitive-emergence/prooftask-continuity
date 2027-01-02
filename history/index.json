@@ -1378,6 +1378,13 @@
    "firstSeen": "2027-01-01T17:55:04.812Z",
    "lastSeen": "2027-01-01T18:17:36.890Z",
    "release": "a52c362bef94f53d5aff51b9ce88998d9cb30a1f"
+  },
+  {
+   "sha256": "948b8c3abf0d5e7f510fb8a98d9e7c32021b658353904840d1ec080b424d04e9",
+   "path": "history/trust-bundles/948b8c3abf0d5e7f510fb8a98d9e7c32021b658353904840d1ec080b424d04e9.json",
+   "firstSeen": "2027-01-02T03:13:23.134Z",
+   "lastSeen": "2027-01-02T03:13:23.134Z",
+   "release": "d1341ee28fd5dc6e60198430f0d282f99a34780e"
   }
  ]
 }
